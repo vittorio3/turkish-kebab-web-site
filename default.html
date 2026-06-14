@@ -1,0 +1,607 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+
+    <title>Turkish-Kebab-pizza-griglia</title>
+    <link rel="icon" type="image/png" sizes="192x192" href="immagini/logo3.png">
+    <meta name="viewport" content="width=device-width, user-scalable=no,initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0">
+
+
+    <style>
+
+
+        /*sistemazione telefoni particolarmente piccoli*/
+        @media (max-width: 396px) {
+            #logImg {
+                width: 100%;
+                height: 100%;
+            }
+        }
+        
+        /*Body background*/
+        body {
+            background-color: black;
+        }
+
+
+        /*FLEX scirtta turkish-kebab 1*/
+
+        .posTurkishKebab {
+            display: flex;
+            flex-wrap: wrap;
+            flex-direction: column;
+        }
+
+        #item-1 {
+            width: 240px;
+            height: 71px;
+        }
+
+        #item-2 {
+            width: 100%;
+            height: 67px;
+        }
+
+        #item-3 {
+            width: 100%;
+            height: 109px;
+        }
+
+
+        /*fine FLEX scirtta turkish-kebab 1*/
+
+
+
+        /*FLEX posizione dei tag dell'header 2*/
+
+        .Header {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: center;
+            width: 100%;
+        }
+
+        /*fine FLEX posizione dei tag dell'header 2*/
+
+
+        /*FLEX  del menu*/
+
+        .menu {
+            display: flex;
+            background-color: red;
+            justify-content: center;
+            padding: 10px;
+        }
+        /*fine FLEX  del menu*/
+
+
+        /*FLEX dove siamo*/
+
+        .mappa {
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        /*fine FLEX  dove siamo*/
+
+        /*FLEX  sottoflexMappa */
+
+        .sottoFlexMappa {
+            display: flex;
+            flex-direction: column;
+            padding: 15px;
+            flex-wrap: wrap;
+        }
+
+        #sottoFlexMappa-item-2 {
+            color: white;
+        }
+
+        #sottoFlexMappa-item-3 {
+            height: 30px;
+            color: white;
+        }
+
+        #sottoFlexMappa-item-4 {
+            color: white;
+            height: 50px;
+        }
+
+
+        /*fine FLEX  sottoflexMappa */
+
+        /*FLEX infosottoflexMappa */
+
+        .infoSottoMappa {
+            display: flex;
+            justify-content: center;
+            flex-direction: column;
+        }
+
+        /*fine FLEX  infosottoflexMappa */
+
+        /*FLEX footer */
+
+        .footer {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            margin-top: 3%
+        }
+
+        #footer-item-1 {
+            height: 150px;
+            margin: 3px;
+        }
+
+        #footer-item-2 {
+            height: 150px;
+            margin: 3px;
+        }
+
+        #footer-item-3 {
+            margin: 15px;
+            height: 120px;
+        }
+
+        #footer-item-5 {
+            color: purple;
+            text-decoration: underline;
+            text-align: center;
+        }
+
+        #footer-item-6 {
+            color: darkgreen;
+            text-decoration: underline;
+            text-align: center;
+        }
+
+        #footer-item-7 {
+            color: aqua;
+            text-decoration: underline;
+            text-align: center;
+        }
+
+        footer a {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        /*fine FLEX  footer */
+
+        #foot {
+            color: grey;
+        }
+
+        /*FLEX  P Iva */
+
+        .piva {
+            display: flex;
+            justify-content: center;
+        }
+
+        /*fine FLEX  P Iva */
+
+
+        /*FLEX  Button mangare */
+
+        .buttonManger {
+            display: flex;
+        }
+
+        #button-item-1 {
+            width: 100%;
+            height: 80px;
+            border-top: none;
+            border-right: 5px solid grey;
+            border-left: none;
+            background-color: black;
+            color: white;
+            font-size: large;
+        }
+
+        #button-item-1:hover {
+            background-color: white;
+            color: black;
+        }
+
+        /*fine FLEX  Button mangare */
+
+        /*FLEX MENU INTERO */
+
+        .menuIntero {
+            padding: 10px;
+            display: flex;
+            flex-wrap: wrap;
+            background-color: white;
+            gap: 9%;
+            column-gap: 9%;
+            justify-content: center;
+        }
+
+        #menuIntero-item {
+            width: 250px;
+            height: 250px;
+            border: 3px solid red;
+            border-radius: 90%;
+        }
+
+
+        #pizze {
+            color: red;
+            text-decoration: underline;
+        }
+        /*fine FLEX MENU INTERO */
+
+        /*FLEX MENUFormat INTERO */
+
+        .formatMenu {
+            display: flex;
+            flex-direction: column;
+        }
+
+            .formatMenu:hover {
+                background-color: lightcyan;
+            }
+        /*fine FLEX MENUFormat INTERO */
+
+        /*FLEX MENUFormat INTERO */
+
+        .footerOrario {
+            display: flex;
+            justify-content: end;
+            flex-wrap: wrap;
+            flex-direction: column;
+            align-items: center;
+        }
+
+
+        #footerOrario-item-2 {
+            color: white;
+        }
+
+        /*fine FLEX MENUFormat INTERO */
+
+
+        table, td {
+            border-collapse: collapse;
+            width: 20%;
+            border-bottom: 1px solid white;
+            border-right: 1px solid white;
+            font-size: 30px;
+            padding: 10px;
+        }
+
+        td {
+            color: white;
+            text-align: right;
+        }
+
+
+        p {
+            text-align: center;
+        }
+
+        .legalita {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            align-items: center;
+            color: red;
+            padding: 2%;
+        }
+
+        /*FLEX box immagini */
+
+        .boxImmagine {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-top:5%;
+        }
+
+        .boxImmagine img{
+            width:80%;
+            height:40%;
+        }
+
+        /*fine box immagini */
+
+
+        /*SCORRIMENTO IMMAGINI*/
+        negozioShower {
+            display:flex;
+            flex-wrap:wrap;
+            flex-direction:column;
+            align-items:center;
+            color: black;
+            width:100%;
+        }
+
+        .nextButton {
+            background-color: black;
+            color: red;
+            font: bold;
+            font-size: 40px;
+            width: 150px;
+            height: 50px;
+        }
+
+        #buttonShower {
+            display: flex;
+            width: 100%;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .Slider img{
+            width:100%;
+        }
+    </style>
+
+    <script src="logicabutton.js"></script>
+
+</head>
+<body>
+
+    <header class="Header">
+
+        <img id="logImg" src="immagini/logo3.png" alt="turkish">
+
+        <div class="posTurkishKebab">
+            <img id="item-1" src="immagini/turkish.jpg" alt="turkish">
+            <img id="item-2" src="immagini/kebabgriglia.jpg" alt="kebab-griglia" />
+            <img id="item-3" src="immagini/robbio.jpg" alt="robbio" />
+        </div>
+    </header>
+
+    <div class="buttonManger">
+        <button onclick="moveTo('menu');" id="button-item-1">MENU'</button>
+        <button onclick="moveTo('dove siamo');" id="button-item-1">DOVE SIAMO</button>
+        <button onclick="moveTo('info');" id="button-item-1">INFO</button>
+    </div>
+
+    <div class="menu" id="menu">
+        <img src="immagini\menu.png" />
+    </div>
+
+    <div class="menuIntero">
+        <!--PIZZA-->
+        <div class="formatMenu">
+            <a href="PIZZE.html">
+                <img id="menuIntero-item" src="immagini/pizza2.jpg" />
+            </a>
+            <center><a id="pizze" href="PIZZE.html"><h1>PIZZE</h1></a></center>
+        </div>
+
+        <!--KEBAB-->
+        <div class="formatMenu">
+            <a href="KEBAB.html">
+                <img id="menuIntero-item" src="immagini/kebab.jpg" />
+            </a>
+            <center><a id="pizze" href="KEBAB.html"><h1>KEBAB</h1></a></center>
+        </div>
+
+        <!--CALZONI-->
+        <div class="formatMenu">
+            <a href="CALZONI.html">
+                <img id="menuIntero-item" src="immagini/calzone.png" />
+            </a>
+            <center><a id="pizze" href="CALZONI.html"><h1>CALZONI</h1></a></center>
+        </div>
+
+        <!--INSALATE-->
+        <div class="formatMenu">
+            <a href="INSALATE.html">
+                <img id="menuIntero-item" src="immagini/insalata.jpg" />
+            </a>
+            <center><a id="pizze" href="INSALATE.html"><h1>INSALATE</h1></a></center>
+        </div>
+
+        <!--GRILL
+    <div class="formatMenu">
+        <a href="GRILL.html">
+            <img id="menuIntero-item" src="immagini/frittelle.jpg" />
+        </a>
+        <center><a id="pizze" href="GRILL.html"><h1>GRILL</h1></a></center>
+    </div>-->
+        <!--DOLCI-->
+        <div class="formatMenu">
+            <a href="DOLCI.html">
+                <img id="menuIntero-item" src="immagini/dolci.jpg" />
+            </a>
+            <center><a id="pizze" href="DOLCI.html"><h1>DOLCI</h1></a></center>
+        </div>
+
+        <!--FRITTELLE-->
+        <div class="formatMenu">
+            <a href="FRITTELLE.html">
+                <img id="menuIntero-item" src="immagini/frittelle.jpeg" />
+            </a>
+            <center><a id="pizze" href="FRITTELLE.html"><h1>FRITTELLE</h1></a></center>
+        </div>
+
+        <!--BEVANDE-->
+        <div class="formatMenu">
+            <a href="BEVANDE.html">
+                <img id="menuIntero-item" src="immagini/bevanda.png" />
+            </a>
+            <center><a id="pizze" href="BEVANDE.html"><h1>BEVANDE</h1></a></center>
+        </div>
+
+        <!--BIRRE-->
+        <div class="formatMenu">
+            <a href="BIRRE.html">
+                <img id="menuIntero-item" src="immagini/birretta.png" />
+            </a>
+            <center><a id="pizze" href="BIRRE.html"><h1>BIRRE</h1></a></center>
+        </div>
+
+
+
+    </div>
+
+    <div class="menu" id="dove siamo">
+        <img src="immagini\posizione.png" />
+    </div>
+
+    <div class="mappa">
+        <iframe id="sottoFlexMappa-item-1" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d701.7348473053436!2d8.593128128551037!3d45.28944649818447!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x478654b90c659c13%3A0x9f57b48505911b44!2sPiazza%20della%20Libert%C3%A0%2C%2015%2C%2027038%20Robbio%20PV!5e0!3m2!1sit!2sit!4v1705331232016!5m2!1sit!2sit" width="100%" height="700" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+        <!--
+      <div class="boxImmagine">
+        <img src="kfoto\1.jpg" />
+        <img src="kfoto\2.jpg" />
+        <img src="kfoto\3.jpg" />
+        <img src="kfoto\4.jpg" />
+    </div>
+    -->
+        <div id="divShower">
+            <div id="Shower">
+                <div class="Slider">
+                    <img src="kfoto/1.jpg" />
+                </div>
+
+                <div class="Slider">
+                    <img src="kfoto/2.jpg" />
+                </div>
+
+                <div class="Slider">
+                    <img src="kfoto/3.jpg" />
+                </div>
+
+                <div class="Slider">
+                    <img src="kfoto/4.jpg" />
+                </div>
+
+                <div class="Slider">
+                    <img src="kfoto/5.jpg"/>
+                </div>
+            </div>
+
+
+            <div id="buttonShower">
+                <button class="nextButton" onclick="nextFoto(-1)">
+                    <
+                </button>
+                <button class="nextButton" onclick="nextFoto(+1)">
+                    >
+                </button>
+            </div>
+        </div>
+
+
+
+
+
+        <div class="infoSottoMappa">
+            <h1 id="sottoFlexMappa-item-2">PIAZZA DELLA LIBERTA' 14 ROBBIO</h1>
+            <h1 id="sottoFlexMappa-item-2">CONSEGNA GRATIS CON SPESA SUPERIORE A 10 EURO</h1>
+            <h1 id="sottoFlexMappa-item-2">CONSEGNA FUORI ROBBIO 2 EURO</h1>
+        </div>
+    </div>
+
+    <footer>
+        <div class="menu" id="info">
+            <img src="immagini\info.png" />
+        </div>
+
+        <div class="footerOrario">
+            <h1 id="footerOrario-item-2">ORARI</h1>
+            <table id="footerOrario-item-1">
+                <tr><td>Lunedì</td><td>11:00 - 00:00</td></tr>
+                <tr><td>Martedì</td><td>11:00 - 00:00</td></tr>
+                <tr><td>Mercoledì</td><td>11:00 - 00:00</td></tr>
+                <tr><td>Giovedì</td><td>11:00 - 00:00</td></tr>
+                <tr><td>Venerdì</td><td>11:00 - 01:00</td></tr>
+                <tr><td>Sabato</td><td>11:00 - 01:00</td></tr>
+                <tr><td>Domenica</td><td>18:00 - 00:00</td></tr>
+            </table>
+        </div>
+
+        <div class="footer">
+
+            <!--INSTAGRAM-->
+            <a href="https://www.instagram.com/turkish_kebab_robbio/" title="Instagram">
+                <img id="footer-item-1" src="immagini/insta.png" />
+                <p id="footer-item-5">@turkish_kebab_robbio</p>
+            </a>
+
+            <!--TIK TOK VECCHIA API
+    <blockquote class="tiktok-embed" cite="https://www.tiktok.com/@dali.d3" data-unique-id="dali.d3" data-embed-from="embed_page" data-embed-type="creator" style="max-width: 780px; min-width: 288px;"> <section> <a target="_blank" href="https://www.tiktok.com/@dali.d3?refer=creator_embed">@dali.d3</a> </section> </blockquote>
+    <script async src="https://www.tiktok.com/embed.js"></script>
+    -->
+            <!--TIK TOK NUOVO NO API-->
+            <a href="https://www.tiktok.com/@dali.d3" title="tik tok">
+                <img id="footer-item-2" src="immagini/tiktok.jpeg" />
+                <p id="footer-item-6">@dali.d3</p>
+            </a>
+
+            <!--CHIAMACI-->
+            <a href="tel:+393347006842" title="chiamaci">
+                <img id="footer-item-2" src="immagini/chiama.png" />
+                <p id="footer-item-6">+39 334 700 6842</p>
+            </a>
+            <!--JUST EAT-->
+            <a href="https://www.justeat.it/restaurants-turkish-kebab-pizza-robbio/menu" title="JUSTEAT">
+                <img id="footer-item-2" src="immagini/justEat.png" />
+                <p id="footer-item-6">Turkish Kebab Pizza</p>
+            </a>
+
+        </div>
+
+        <div class="legalita">
+            <a href="https://www.iubenda.com/privacy-policy/78602158" class="iubenda-black iubenda-noiframe iubenda-embed iubenda-noiframe " title="Privacy Policy ">Privacy Policy</a>
+            <a href="https://www.iubenda.com/privacy-policy/78602158/cookie-policy" class="iubenda-black iubenda-noiframe iubenda-embed iubenda-noiframe " title="Cookie Policy ">Cookie Policy</a>
+        </div>
+   
+        <div class="piva">
+            <p id="foot">&copy; Turkish kebab-pizza-griglia - Piazza della libertà, 14, 27038 ROBBIO PV - P.IVA. 02749440034</p>
+        </div>
+    </footer>
+</body>
+</html>
+
+<script>
+    //IMPOSTA TUTTE LE FOTO A DISPLAY NONE TRANNE LA PRIMA
+
+
+    function defaultSlide() {
+        var slide = document.getElementsByClassName('Slider');
+        for (x = 1; x < slide.length; x++)slide[x].style.display = "none";
+    } window.onload = defaultSlide();
+
+    var slideNow = 0;
+
+    // PER I CHECK DI CONTROLLO DELLA FZ DECOMMENTA GLI ALERT
+    function nextFoto(n) {
+
+        //alert(slide.length); alert(slideNow);
+
+        var slide = document.getElementsByClassName('Slider');
+
+        if ((slideNow + n) >= slide.length) {
+            slide[0].style.display = "inline";
+            slide[slideNow].style.display = "none";
+            slideNow = 0;
+            //alert("primo if " + slideNow);
+
+        }
+        else if ((slideNow + n) < 0) {
+
+            slide[slide.length - 1].style.display = "inline";
+            slide[0].style.display = "none";
+            slideNow = slide.length - 1;
+            //alert("sec if " + slideNow);
+        } else {
+            slide[slideNow + n].style.display = "inline";
+            slide[slideNow].style.display = "none";
+            slideNow += n;
+            //alert("els " + slideNow);
+        }
+
+    }
+
+</script>

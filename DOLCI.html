@@ -1,0 +1,348 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <title>Dolci</title>
+    <link rel="icon" type="image/png" sizes="192x192" href="immagini/logo3.png">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+
+        /*sistemazione telefoni particolarmente piccoli*/
+
+        @media (max-width: 396px) {
+            #logImg {
+                width: 100%;
+                height: 100%;
+            }
+
+            .pizza {
+                padding: 10px;
+                display: flex;
+                flex-direction: column;
+                border: 3px solid darkred;
+                flex-wrap: wrap;
+                width: 220px;
+                align-items: center;
+            }
+        }
+
+        body {
+            background-color: black;
+        }
+
+        /*FLEX  LISTA PIZZA */
+
+        .listaPizze {
+            padding: 10px;
+            display: flex;
+            background-color: white;
+            gap: 10px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+            /*fine FLEX  LISTA PIZZA */
+
+            .listaPizze h1:nth-child(2n+1) {
+                color: red;
+            }
+
+            .listaPizze h1:nth-child(2n) {
+                color: green;
+            }
+
+            .listaPizze p {
+                color: black;
+            }
+
+
+        /*FLEX scirtta turkish-kebab 1*/
+
+        .logo {
+            display: flex;
+            flex-direction: column;
+        }
+
+        #item-1 {
+            width: 240px;
+            height: 71px;
+        }
+
+        #item-2 {
+            width: 100%;
+            height: 67px;
+        }
+
+        #item-3 {
+            width: 100%;
+            height: 109px;
+        }
+
+        /*fine FLEX scirtta turkish-kebab 1*/
+
+        /*FLEX posizione dei tag dell'header 2*/
+
+        .Header {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: center;
+            width: 100%;
+        }
+
+        /*fine FLEX posizione dei tag dell'header 2*/
+
+        .menu {
+            display: flex;
+            background-color: red;
+            justify-content: center;
+            padding: 10px;
+        }
+
+
+        /*FLEX footer */
+
+        .footer {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            margin-top: 3%;
+        }
+
+        #footer-item-1 {
+            height: 150px;
+            margin: 3px;
+        }
+
+        #footer-item-2 {
+            height: 150px;
+            margin: 3px;
+        }
+
+        #footer-item-3 {
+            margin: 15px;
+            height: 120px;
+        }
+
+        #footer-item-5 {
+            color: purple;
+            text-decoration: underline;
+            text-align: center;
+        }
+
+        #footer-item-6 {
+            color: darkgreen;
+            text-decoration: underline;
+            text-align: center;
+        }
+
+        #footer-item-7 {
+            color: aqua;
+            text-decoration: underline;
+            text-align: center;
+        }
+
+        /*fine FLEX  footer */
+
+        /*FLEX  P Iva */
+
+        .piva {
+            display: flex;
+            justify-content: center;
+        }
+
+        #foot {
+            color: grey;
+        }
+
+        /*fine FLEX  P Iva */
+
+
+
+        /*FLEX   PIZZA */
+
+        .pizza {
+            padding: 10px;
+            display: flex;
+            flex-direction: column;
+            border: 3px solid darkred;
+            flex-wrap: wrap;
+            width: 340px;
+            align-items: center;
+        }
+
+            .pizza:hover {
+                background-color: lightcyan;
+            }
+
+        #pizza-item-1 {
+            width: 100%;
+            height: 313px;
+            border: 3px solid red;
+        }
+
+        /*fine FLEX PIZZA */
+
+
+        /*FLEX nomeEPrezzo */
+
+        .nomeEPrezzo {
+            display: flex;
+            flex-direction: column;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+
+
+        p {
+            text-align: center;
+        }
+        /*fine FLEX nomeEPrezzo */
+
+        .legalita {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            align-items: center;
+            color: red;
+            padding: 2%;
+        }
+
+        /*FLEX MENUFormat INTERO */
+
+        .footerOrario {
+            display: flex;
+            justify-content: end;
+            flex-wrap: wrap;
+            flex-direction: column;
+            align-items: center;
+        }
+
+
+        #footerOrario-item-2 {
+            color: white;
+        }
+
+        /*FLEX MENUFormat INTERO */
+
+
+        table, td {
+            border-collapse: collapse;
+            width: 20%;
+            border-bottom: 1px solid white;
+            border-right: 1px solid white;
+            font-size: 30px;
+            padding: 10px;
+        }
+
+        td {
+            color: white;
+            text-align: right;
+        }
+
+
+    </style>
+</head>
+<body>
+
+    <header class="Header">
+        <img id="logImg" src="immagini/logo3.png" alt="turkish">
+        <div class="logo">
+            <img id="item-1" src="immagini/turkish.jpg" alt="turkish">
+            <img id="item-2" src="immagini/kebabgriglia.jpg" alt="kebab-griglia" />
+            <img id="item-3" src="immagini/robbio.jpg" alt="robbio" />
+        </div>
+    </header>
+
+    <div class="menu" id="menu">
+        <img src="immagini\dolci.png" />
+    </div>
+
+
+
+    <div class="listaPizze">
+
+        <!--BAKLAVA 4 PEZZI-->
+        <div class="pizza">
+            <div class="nomeEPrezzo">
+                <h1>BAKLAVA 4 PEZZI</h1>
+                <h1>3,00€</h1>
+                <h2>info</h2>
+                <p id="nomeEPrezzo-item-2">pasta sfoglia, burro, pistacchio, sciroppo di zucchero.</p>
+            </div>
+        </div>
+
+        <!--KADAYIF-->
+        <div class="pizza">
+            <div class="nomeEPrezzo">
+                <h1>KADAYIF</h1>
+                <h1>3,00€</h1>
+                <h2>info</h2>
+                <p id="nomeEPrezzo-item-2">pasta grattuggiata, pistacchio, sciroppo di zucchero.</p>
+            </div>
+        </div>
+
+    </div>
+
+
+    <footer>
+        <div class="menu" id="info">
+            <img src="immagini\info.png" />
+        </div>
+
+        <div class="footerOrario">
+            <h1 id="footerOrario-item-2">ORARI</h1>
+            <table id="footerOrario-item-1">
+                <tr><td>Lunedì</td><td>11:00 - 00:00</td></tr>
+                <tr><td>Martedì</td><td>11:00 - 00:00</td></tr>
+                <tr><td>Mercoledì</td><td>11:00 - 00:00</td></tr>
+                <tr><td>Giovedì</td><td>11:00 - 00:00</td></tr>
+                <tr><td>Venerdì</td><td>11:00 - 01:00</td></tr>
+                <tr><td>Sabato</td><td>11:00 - 01:00</td></tr>
+                <tr><td>Domenica</td><td>18:00 - 00:00</td></tr>
+            </table>
+        </div>
+
+        <div class="footer">
+
+            <!--INSTAGRAM-->
+            <a href="https://www.instagram.com/turkish_kebab_robbio/" title="Instagram">
+                <img id="footer-item-1" src="immagini/insta.png" />
+                <p id="footer-item-5">@turkish_kebab_robbio</p>
+            </a>
+
+            <!--TIK TOK VECCHIA API
+            <blockquote class="tiktok-embed" cite="https://www.tiktok.com/@dali.d3" data-unique-id="dali.d3" data-embed-from="embed_page" data-embed-type="creator" style="max-width: 780px; min-width: 288px;"> <section> <a target="_blank" href="https://www.tiktok.com/@dali.d3?refer=creator_embed">@dali.d3</a> </section> </blockquote>
+            <script async src="https://www.tiktok.com/embed.js"></script>
+            -->
+            <!--TIK TOK NUOVO NO API-->
+            <a href="https://www.tiktok.com/@dali.d3" title="tik tok">
+                <img id="footer-item-2" src="immagini/tiktok.jpeg" />
+                <p id="footer-item-6">@dali.d3</p>
+            </a>
+
+            <!--CHIAMACI-->
+            <a href="tel:+393347006842" title="chiamaci">
+                <img id="footer-item-2" src="immagini/chiama.png" />
+                <p id="footer-item-6">+39 334 700 6842</p>
+            </a>
+            <!--JUST EAT-->
+            <a href="https://www.justeat.it/restaurants-turkish-kebab-pizza-robbio/menu" title="JUSTEAT">
+                <img id="footer-item-2" src="immagini/justEat.png" />
+                <p id="footer-item-6">Turkish Kebab Pizza</p>
+            </a>
+
+        </div>
+
+        <div class="legalita">
+            <a href="https://www.iubenda.com/privacy-policy/78602158" class="iubenda-black iubenda-noiframe iubenda-embed iubenda-noiframe " title="Privacy Policy ">Privacy Policy</a>
+            <a href="https://www.iubenda.com/privacy-policy/78602158/cookie-policy" class="iubenda-black iubenda-noiframe iubenda-embed iubenda-noiframe " title="Cookie Policy ">Cookie Policy</a>
+        </div>
+
+        <div class="piva">
+            <p id="foot">&copy; Turkish kebab-pizza-griglia - Piazza della libertà, 14, 27038 ROBBIO PV - P.IVA. 02749440034</p>
+        </div>
+    </footer>
+
+</body>
+</html>
